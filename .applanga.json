@@ -6,7 +6,7 @@
         {
           "path": "./Android-XML/en/en.xml",
           "file_format": "android_xml",
-          "tag": "app:strings.xml",
+          "tag": "app:strings:4538.xml",
           "language": "en"
         }
       ]
@@ -16,7 +16,7 @@
         {
           "path": "./Android-XML/<language>/<language>.xml",
           "file_format": "android_xml",
-          "tag": "app:strings.xml",
+          "tag": "app:strings:4538.xml",
           "exclude_languages": [
             "en"
           ]
